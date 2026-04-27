@@ -11,7 +11,7 @@ Python solutions and notes for LeetCode-style algorithm problems.
 ├── id001_two_sum/
 │   ├── README.md
 │   └── solution.py
-├── id002_add_tow_listnode/
+├── id002_add_two_numbers/
 │   ├── README.md
 │   └── solution.py
 ├── 排序/
@@ -38,7 +38,7 @@ Python solutions and notes for LeetCode-style algorithm problems.
 | # | Problem | Directory |
 |---:|---|---|
 | 1 | Two Sum | [`id001_two_sum`](./id001_two_sum/) |
-| 2 | Add Tow Listnode | [`id002_add_tow_listnode`](./id002_add_tow_listnode/) |
+| 2 | Add Two Numbers | [`id002_add_two_numbers`](./id002_add_two_numbers/) |
 | 3 | Length Longest Substring | [`id003_length_longest_substring`](./id003_length_longest_substring/) |
 | 4 | Median Of Two Sorted Arrays | [`id004_median_of_two_sorted_arrays`](./id004_median_of_two_sorted_arrays/) |
 | 5 | Longest Palindromic Substring | [`id005_longest_palindromic_substring`](./id005_longest_palindromic_substring/) |
@@ -86,7 +86,7 @@ Python solutions and notes for LeetCode-style algorithm problems.
 | 102 | Level Order | [`id102_level_order`](./id102_level_order/) |
 | 104 | Max Depth | [`id104_max_depth`](./id104_max_depth/) |
 | 105 | Build Tree | [`id105_build_tree`](./id105_build_tree/) |
-| 108 | Sorted Arrary To Bst | [`id108_sorted_arrary_to_bst`](./id108_sorted_arrary_to_bst/) |
+| 108 | Sorted Array To Bst | [`id108_sorted_array_to_bst`](./id108_sorted_array_to_bst/) |
 | 114 | Flatten Binary Tree | [`id114_flatten_binary_tree`](./id114_flatten_binary_tree/) |
 | 118 | Pascals Triangle | [`id118_pascals_triangle`](./id118_pascals_triangle/) |
 | 121 | Best Time To Buy And Sell Stock | [`id121_best_time_to_buy_and_sell_stock`](./id121_best_time_to_buy_and_sell_stock/) |
@@ -98,7 +98,7 @@ Python solutions and notes for LeetCode-style algorithm problems.
 | 139 | Word Break | [`id139_word_break`](./id139_word_break/) |
 | 141 | Has Cycle | [`id141_has_cycle`](./id141_has_cycle/) |
 | 142 | Detect Cycle | [`id142_detect_cycle`](./id142_detect_cycle/) |
-| 146 | LRU Cache | [`id146_LRU_cache`](./id146_LRU_cache/) |
+| 146 | LRU Cache | [`id146_lru_cache`](./id146_lru_cache/) |
 | 148 | Sort List | [`id148_sort_list`](./id148_sort_list/) |
 | 152 | Maximum Product Subarray | [`id152_maximum_product_subarray`](./id152_maximum_product_subarray/) |
 | 153 | Find Minimum In Rotated Sorted Array | [`id153_find_minimum_in_rotated_sorted_array`](./id153_find_minimum_in_rotated_sorted_array/) |
@@ -118,7 +118,7 @@ Python solutions and notes for LeetCode-style algorithm problems.
 | 234 | Is Palindrome | [`id234_is_palindrome`](./id234_is_palindrome/) |
 | 236 | Lowest Common Ancestor | [`id236_lowest_common_ancestor`](./id236_lowest_common_ancestor/) |
 | 238 | Product Except Self | [`id238_product_except_self`](./id238_product_except_self/) |
-| 239 | Max Slide Window | [`id239_max_slide_window`](./id239_max_slide_window/) |
+| 239 | Sliding Window Maximum | [`id239_sliding_window_maximum`](./id239_sliding_window_maximum/) |
 | 240 | Search Matrix | [`id240_search_matrix`](./id240_search_matrix/) |
 | 279 | Perfect Squares | [`id279_perfect_squares`](./id279_perfect_squares/) |
 | 283 | Move Zeros | [`id283_move_zeros`](./id283_move_zeros/) |
